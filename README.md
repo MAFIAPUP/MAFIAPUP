@@ -27,7 +27,7 @@
 <div align= "center">
    Mafioso kin , doubles interact with extreme care or hide/block me , please don't treat me as a roleplayer , especially in Mafioso cosplays ,i don't mind Forsaken characthers interacting.
   
-  I'm a yumeshippers , antis dni
+  Taken by my beloved bunny , Eli , I love you so much ! ( ＾ω＾ )
   
   Don't get me into drama , i can't get stressed due to medical and mental reasons , if you have any problem with me , interact with care or whisper
 </p>
@@ -64,7 +64,7 @@
     $${\Large\textbf{  friends + oomfs .}}$$
   </summary>
 <div align= "center">
-   Im taken by my beloved puppy , my Eli , I love you so much<3.
+   
 
   I don't stay much online when i am alone , im always with my partner or friends ,  Always ask for interact and cuddle me , i don't bite
   
