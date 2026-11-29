@@ -15,7 +15,7 @@
 
 <p align="center"> 𖥻 ׁ ׅ  Livy  𓂃 ou ⤷ ༄.° Mafioso ! ׁ ׅ </p>
 
-<p align="center"> 𐂯 ૮ ˙Ⱉ˙ ა rawr!  Don ⤶ . </p>
+<p align="center"> 𐂯 ૮ ˙Ⱉ˙ ა !   ⤶ . </p>
 
 
 <!--INFO-->
@@ -64,11 +64,11 @@
     $${\Large\textbf{  friends + oomfs .}}$$
   </summary>
 <div align= "center">
-  Im always near my beloved friends and oomfs , shout out to everyone <3.
+   Im taken by my beloved puppy , my Eli , I love you so much<3.
 
-  I don't stay much online when i am alone ,  Always ask for interact and cuddle me , i don't bite
+  I don't stay much online when i am alone , im always with my partner or friends ,  Always ask for interact and cuddle me , i don't bite
   
-  My beloved Bunnies: Alex , Vivian / Logan , Toejam , Crash , Shanty , Elliot , Fish , and Clover.
+  My beloved friends: Alex , Vivian / Logan , Toejam , Crash , Shanty , Elliot , Fish , and Clover.
 </p>
 </details>
 
