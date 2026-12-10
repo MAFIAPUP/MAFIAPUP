@@ -27,7 +27,7 @@
 <div align= "center">
    Mafioso kin , doubles interact with extreme care or hide/block me , please don't treat me as a roleplayer , especially in Mafioso cosplays ,i don't mind Forsaken characthers interacting.
   
-  Taken by my beloved bunny , Eli , I love you so much ! ( ＾ω＾ )
+  
   
   Don't get me into drama , i can't get stressed due to medical and mental reasons , if you have any problem with me , interact with care or whisper
 </p>
@@ -66,9 +66,9 @@
 <div align= "center">
    
 
-  I don't stay much online when i am alone , im always with my partner or friends ,  Always ask for interact and cuddle me , i don't bite
+  I don't stay much online when i am alone ,  Always ask for interact and cuddle me , i don't bite
   
-  My beloved friends: Alex , Vivian / Logan , Toejam , Crash , Shanty , Elliot , Fish , and Clover.
+  
 </p>
 </details>
 
@@ -87,7 +87,7 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
 </p>
 </details>
 
-<p align="center"> 𐔌  .  Im a minor and i use He/Him or He/it pronouns , i don't mind They/They tho.  !  ୧ </p>
+<p align="center"> 𐔌  .  Im a minor  !  ୧ </p>
 <p align="center"> 𐔌  .  Remember , im friendly , just always IWC , free to whispers if you wanna talk with me .  !  ୧ </p>
 <p align="center"> •ﻌ• </p>
 
