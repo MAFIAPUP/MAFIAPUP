@@ -44,8 +44,8 @@
    Bon the Hare — The Walten Files (TWF) Yumeshipper , doubles strict DNI and block me.
   
   Chance — Forsaken Yumeshipper , doubles IWC , i don't mind cosplayers or kins , but don't expect me to treat you romantically.
-   
-  Telamon — Roblox , doubles dni and block.
+
+ Telamon — Roblox , doubles dni and block.
   
   Mafioso kin — Forsaken , Doubles DNI
   Captain Red — Among us show , Questioning Kin
