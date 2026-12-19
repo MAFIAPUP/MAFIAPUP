@@ -26,7 +26,7 @@
   </summary>
 <div align= "center">
    Mafioso kin , doubles interact with extreme care or hide/block me , please don't treat me as a roleplayer , especially in Mafioso cosplays ,i don't mind Forsaken characthers interacting.
-  
+   Taken by my beloved bunny @E <3
   
   
   Don't get me into drama , i can't get stressed due to medical and mental reasons , if you have any problem with me , interact with care or whisper
@@ -43,9 +43,11 @@
    Bon the Hare — The Walten Files (TWF) Yumeshipper , doubles strict DNI and block me.
   
   Chance — Forsaken Yumeshipper , doubles IWC , i don't mind cosplayers or kins , but don't expect me to treat you romantically.
+  Telamon — Roblox , doubles dni and block.
   
   Mafioso kin — Forsaken , Doubles DNI
  Captain Red — Among us show , Questioning Kin
+ Jack Walten — The Walten Files , Questioning kin
 </p>
 </details>
 
@@ -66,8 +68,9 @@
 <div align= "center">
    
 
-  I don't stay much online when i am alone ,  Always ask for interact and cuddle me , i don't bite
-  
+  I don't stay much online when i am alone ,  Always ask for interact and cuddle me unless im with my partner , then leave me alone and don't cud please ! 
+  Im very social but also very shy , please be careful when approaching me , i won't be rude but its hard to open up
+   I mostly stay with my friend group ; Shanty , Toejam , Crash , Vivian , Fish , Elliot and Con 
   
 </p>
 </details>
