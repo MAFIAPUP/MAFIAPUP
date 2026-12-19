@@ -26,7 +26,7 @@
   </summary>
 <div align= "center">
    Mafioso kin , doubles interact with extreme care or hide/block me , please don't treat me as a roleplayer , especially in Mafioso cosplays ,i don't mind Forsaken characthers interacting.
-   Taken by my beloved bunny @E <3
+                  Taken by my beloved bunny @E <3
   
   
   Don't get me into drama , i can't get stressed due to medical and mental reasons , if you have any problem with me , interact with care or whisper
