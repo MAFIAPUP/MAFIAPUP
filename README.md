@@ -108,6 +108,8 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
    I mostly stay with my partner on PT and im a very clingy person , if you see me with my beloved , ask before cuddling 
   
    Hi my love , I hope you reading this , i just want you to know how much i love you , your one and only Mafioso <3
+
+   <p align="center"><img width="1500" height="500" alt=" (1)" src="https:https://www.tumblr.com/livyycarling/836724433218650112?source=share//github.com/user-attachments/assets/30162626-ed08-4143-b5c7-176e1d680f8a" /></p>
 <p align="center">╚══════════✿══════✿═════════╝ </p>
 <p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
 
