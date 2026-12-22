@@ -103,10 +103,9 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
     $${\Large\textbf{  relashionship .}}$$
   </summary>
 <div align= "center">
-  Taken by My Beloved Bat since 11 / 23 / 2026 ! 
-  I mostly stay with my partner on PT and im a very clingy person , if you see me with my beloved , ask before cuddling ! 
-  
-<p align="center"><img  (1)" src="https://www.tumblr.com/livyycarling/836724433218650112?"source=share//github.com/user-attachments/assets/30162626-ed08-4143-b5c7-176e1d680f8a" /></p>
+  Taken by My Beloved Bat since 11 / 23 / 2026 ! ♡
+  I mostly stay with my partner on PT and im a very clingy person , if you see me with my beloved , ask before cuddling !
+   Hi my love , I hope you reading this , i just want you to know how much i love you , your one and only Mafioso <3
 <p align="center">╚══════════✿══════✿═════════╝ </p>
 <p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
 
