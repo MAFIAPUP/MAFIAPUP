@@ -97,6 +97,13 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
 <p align="center"> 𐔌  .  Im a minor  !  ୧ </p>
 <p align="center"> 𐔌  .  Remember , im friendly , just always IWC , free to whispers if you wanna talk with me .  !  ୧ </p>
 <p align="center"> •ﻌ• </p>
+<!--INFO-->
+<div align="center">
+<details>
+  <summary>
+    $${\Large\textbf{  relashionship .}}$$
+  </summary>
+<div align= "center">
 
 <p align="center">╚══════════✿══════✿═════════╝ </p>
 <p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
