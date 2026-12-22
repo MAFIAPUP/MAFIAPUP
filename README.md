@@ -109,9 +109,9 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
   
    Hi my love , I hope you reading this , i just want you to know how much i love you , your one and only Mafioso <3
 
-   <p align="center"><img width="1500" height="500" alt=" (1)" src="https:https://www.tumblr.com/livyycarling/836724433218650112?source=share//github.com/user-attachments/assets/30162626-ed08-4143-b5c7-176e1d680f8a" /></p>
+  
 <p align="center">╚══════════✿══════✿═════════╝ </p>
-<p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
+<p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌que ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
 
 <p align="cetner"><img width="1500" height="500" alt="tumblr_3594706d0171dc70e856fa1c7addd4a6_aa1fd5f9_640 (1)" src="https://github.com/user-attachments/assets/139e579c-b327-4ffe-8dcf-11b438b1b9f2" /></p>
 <p align="center"><img width="1500" height="500" alt="tumblr_a7123fc369d348a4ac938465504bc0c3_3c2199fa_2048 (2)" src="https://github.com/user-attachments/assets/8509c302-9708-41de-9214-b8ccb0d78507" /></p>
