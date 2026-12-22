@@ -104,7 +104,9 @@ Be patient with me , im a sensitive person , don't be rude to me or i will be to
   </summary>
 <div align= "center">
   Taken by My Beloved Bat since 11 / 23 / 2026 ! ♡
-  I mostly stay with my partner on PT and im a very clingy person , if you see me with my beloved , ask before cuddling !
+  
+   I mostly stay with my partner on PT and im a very clingy person , if you see me with my beloved , ask before cuddling 
+  
    Hi my love , I hope you reading this , i just want you to know how much i love you , your one and only Mafioso <3
 <p align="center">╚══════════✿══════✿═════════╝ </p>
 <p align="center"> ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ </p>
